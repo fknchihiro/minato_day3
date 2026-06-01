@@ -1,0 +1,599 @@
+<!doctype html>
+<html lang="ja">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0">
+	<title>【みなと・夏至病】6_20 逃げ水駆け足</title>
+<style>
+*{margin:0;padding: 0;font-size: 14px;font-family : 'メイリオ',Meiryo,Osaka,'ヒラギノ角ゴ Pro W3','Hiragino Kaku Gothic Pro','ＭＳ Ｐゴシック','MS PGothic',sans-serif;}
+body{width: 100%;margin: 0;padding: 0;background-color: #f7f7f7;position: relative;}
+a{color: #666666;}
+a:hover{color: #CD0000;}
+h1{font-size: 21px;color: #666666;margin: 0px;padding: 0px;border-bottom: 1px solid #CCCCCC;}
+h2{font-size: 16px;color: #666666;margin: 5px;padding: 50px 0 0 0;border-bottom: 1px dotted #CCCCCC;}
+label{transition: all 0.2s;}
+#toggle{display: none;}
+#label_toggle{display: block;width: 100px;text-align: center;padding: 0;border: 2px solid #CD0000;background-color: #FFFFFF;color: #CD0000;border-radius: 15px;position: fixed;top: 10px;right: 10px;z-index: 1005;}
+#label_toggle:hover{background-color:#CD0000;color:#FFFFFF;}
+header{display: block;width: 0px;height: 100%;position: fixed;background-color: #FFFFFF;border-left: 1px solid #CCCCCC;z-index: 2;top: 0;right: 0;overflow-y: auto;overflow-x: hidden;transition: all 0.2s;padding: 50px 0 0 0;box-sizing: border-box;}
+#toggle:checked + header{width: 200px;}
+header label{display: block;width: 180px;margin:0 5px;padding: 5px;border-bottom: 1px dotted #EFEFEF;}
+header label input[type="checkbox"]{margin-right: 5px;}
+label:hover{cursor:pointer;background-color: #EFEFEF;}
+.wrapper{display: block;width: calc(100% - 30px);max-width: 1100px;padding: 30px 15px 100px 15px;margin: 0 AUTO;overflow: hidden;position: relative;background-color: #FFFFFF;}
+/* ログ部分 */
+dl{display: block;margin: 0;padding: 3px;box-sizing: border-box;}
+dl::after{display: block;content: "";clear: both;}
+dt{display: block;font-size: 0.8em;font-weight: bold;float: left;width: 100px;margin: 0;padding: 5px 5px;text-align: right;white-space: nowrap;overflow: hidden;text-overflow: ellipsis;}
+dd{display: block;width: calc(100% - 120px);margin: 0;padding: 2px;float: right;line-height: 1.8em;}
+.zatsudan{width: 95%;margin: 0 0 0 AUTO;background:#f7f7f7;border-left:1px solid #CCCCCC;}
+.other{background-color:#fff7ef;}
+.secret{width: 98%;margin: 0 0 0 AUTO;border-left:3px solid #CCCCCC;}
+.group{background:#f9f9f9;border-left:1px solid #CCCCCC;}
+@media (max-width:480px){
+  dt{display: inline-block;float: none;width: calc(100% - 6px);margin: 0;padding: 3px 0 0 3px;text-align: left;}
+  dd{display: inline-block;width: calc(100% - 6px);padding: 3px;float: none;}
+}
+</style>
+<style>
+.tab_0{background-color:#ffeeec;border-color:#e37f96;}
+.tab_0.selected{display: none;}
+.tab_1{background-color:#eaffff;border-color:#15b3b3;}
+.tab_1.selected{display: none;}
+
+</style>
+</head>
+<body>
+<label for="toggle" id="label_toggle">表示/非表示</label>
+<input type="checkbox" name="toggle" id="toggle">
+<header>
+<label>▽ 非表示にするタブ</label>
+<label for="main"><input type="checkbox" onClick="Hide(this)" class="checkbox" id="main">メイン</label>
+<label for="zatsudan"><input type="checkbox" onClick="Hide(this)" class="checkbox" id="zatsudan">雑談</label>
+<label for="tab_0"><input type="checkbox" onClick="Hide(this)" class="checkbox" id="tab_0">天界</label><label for="tab_1"><input type="checkbox" onClick="Hide(this)" class="checkbox" id="tab_1">成長</label>
+</header>
+<div class="wrapper">
+<h1>【みなと・夏至病】6_20 逃げ水駆け足</h1>
+<h2 id="day1">【みなと・夏至病】6_20 逃げ水駆け足</h2>
+<dl style="color:#545454" class="zatsudan"><dt>▼</dt><dd>【お知らせ】<br>・ハウスルール等を画面上に表示しております。開始前にご一読ください。<br><br>・本卓はKPレス対応シナリオのため、一部の場面でPCの行動が制限されることがあります。（提示される選択肢より行動を決めてもらう等）<br><br>・ダイス結果や選択によりルートが分岐されます。いつもよりもKPへのゴネが効かないシナリオであることをご了承ください。<br><br>・これは全4話のキャンペーンシナリオの3話目です。<br>　最後まで遊ばないと何もわかりません。 </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>よし </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>駆け足ってなんだ　また走るのか </dd></dl>
+<dl style="color:#03a9f4" class="zatsudan"><dt>ぽるた</dt><dd>着席っ！！ </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>えらい </dd></dl>
+<dl style="color:#03a9f4" class="zatsudan"><dt>ぽるた</dt><dd>この回の部屋だーいすき　お色味が </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>千早</dt><dd>ただいまー！ </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>千早</dt><dd>天界ご用意しました！ </dd></dl>
+<dl style="color:#03a9f4" class="zatsudan"><dt>ぽるた</dt><dd>あざす！！ </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>おかえり </dd></dl>
+<dl style="color:#03a9f4" class="group tab_0"><dt>ぽるた</dt><dd>スチャ </dd></dl>
+<dl style="color:#e91e63" class="group tab_0"><dt>千早</dt><dd>いらっしゃ！ </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>千早</dt><dd>ダッシュダッシュで！ </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>千早</dt><dd>いきましょうね！ </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>ダッシュかあ </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>がんばります！ </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>千早</dt><dd>よし！準備おっけー！ </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>こちらもいつでも行けます！ </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>千早</dt><dd>でははじめていきますかね！？！？！ </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>千早</dt><dd>がんばれ～～～！！ </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>お願いします！！！ </dd></dl>
+<dl style="color:#03a9f4" class="group tab_0"><dt>ぽるた</dt><dd>辛い回でもある </dd></dl>
+<dl style="color:#03a9f4" class="group tab_0"><dt>ぽるた</dt><dd>こころが </dd></dl>
+<dl style="color:#545454" class="zatsudan"><dt>▼</dt><dd><br><br><br>…<br><br><br><br> </dd></dl>
+<dl style="color:#545454" class="zatsudan"><dt>▼</dt><dd><br><br><br>…<br><br><br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>親戚の家に泊まることになった。<br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>この村は、なんとなく、おかしい気がする。<br><br>理由は沢山ある。<br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br><br>それをひとつずつ、振り返っていこうと思う。<br><br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>**********************************<br><br><br><br>「夏に至る病」<br><br><br><br><br>　みっつめ<br><br>　　　　　逃げ水駆け足<br><br><br><br>　作：稀彦 様<br><br><br><br>********************************** </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br><br><br>…<br><br><br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>あなたはこの6月、ほとんどを親戚の家で過ごすことになっていた。 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>理由はなんでもいい。<br>未成年であれば両親の仕事の都合であるだろうし、成人しているのであれば、住んでいるアパートが全焼したのかもしれない。 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>いやはや全く、世の中、何が起こるかわからないものだから。<br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>日付で言うならば、6月1日から、6月22日まで。そこそこの期間だ。 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>あなたを受け入れたのは叔父だった。 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>叔父はのどかな土地――言葉を選ばずに言うとクソ田舎――に平屋の一軒家を建て、そこで独り住んでいる。<br><br>その一室を、あなたは6月の大半間借りしていた。 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>叔父は言う。 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>「この村、ちょっと変わってるからさ。馴染むまで時間かかるかもねえ」<br><br>「あ、だから、ここにいる間に馴染めきれないかも」<br><br> </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>ちょっとどころじゃないです </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br><br>「無理だな、って思ったら、すぐに逃げるんだよ。」<br><br>「他人の家にまでは入ってこないからさ」<br><br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>あなたはそんな話を聞き流しつつ。 </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>すぐ逃げたんです </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>今日も、梅雨のわりに晴れている空を、縁側から見上げていた。 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br><br><br>…<br><br><br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>今日は、6月20日。<br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>昨日と一昨日、6月18日と19日はひどい目にあった。<br>今日こそ平和に過ごしたい。 </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>おそら綺麗 </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>二日連続だったのか </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>そんなことを考えながら………<br><br>性懲りもなく、あなたは叔父の家を出て散歩をしていた。 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>普通なら家でおとなしくしているのだろうが、ここは田舎。<br>電波はギリギリ通っているらしいが、場所によるそうで。 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>あなたはこの村に来てから、電波ガチャに成功した試しはない。 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>まあ、つまるところ。<br><br>暇なのであった。<br><br> </dd></dl>
+<dl style="color:#e91e63" class="group tab_0"><dt>千早</dt><dd>しんどかったね……… </dd></dl>
+<dl style="color:#e91e63" class="group tab_0"><dt>千早</dt><dd>みなとくんは覗き込むかねえ </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「はあ……さすがに一日クロスワードは気が狂うな……」 </dd></dl>
+<dl style="color:#e91e63" class="group tab_0"><dt>千早</dt><dd>1日ｗｗｗｗｗｗｗｗ </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「肩もこってきたし、軽く散歩でもするか…猫の１匹にでも会えたらラッキーだし…」 </dd></dl>
+<dl style="color:#e91e63" class="group tab_0"><dt>千早</dt><dd>ここまで千早と一緒なんだよな……あともうここまで来たら生き残る道って一本　手を振り払ってダメージに耐えるしかないから………… </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>公園とかないんですかね </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>千早</dt><dd>choice[公園ある,公園ない] (choice[公園ある,公園ない]) ＞ 公園ある</dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>千早</dt><dd>あった </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>あったｗｗｗｗｗｗｗ </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>捨てたもんじゃなかったな、村 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「餌もって公園でもぶらつくか…」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>と思ったあなたは、公園に向かう。<br>＜幸運＞で猫がいるか判定。 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>CCB&lt;=55 【幸運】 (1D100&lt;=55) ＞ 25 ＞ 成功</dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>いた！！！ </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>1d3を振ってください。 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>1d3 (1D3) ＞ 2</dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>2匹猫を見つけました。 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>やったあ～！！ </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「お！おおお？……いたいた」小声になる </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>にゃおん </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「…………こんちには」屈んでじりじり近づく </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>みゃーん </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>！！！！！！！！ </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>かわいいいいいい </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「はじめて見る顔だよね？」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>なうん </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「ここに住んでるの？」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>みー </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「かわいいこたちだね……ところでお腹空いてない？」餌を差し出しながら </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>猫を手懐けられるか　APP*5で判定します。<br>餌を持っているので＋30補正ありでいいですよ </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>よしきた </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>CCB&lt;=10*5+30 【APP × 5】 (1D100&lt;=80) ＞ 95 ＞ 失敗</dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>あっぶな </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>ふぎ………（ずりずり警戒） </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>なんで？？？？ </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>俺の何が駄目だった？ </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>千早</dt><dd>なんでよ </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>教えてくれ </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>がっつきすぎた？ </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>ふしゃーーーー………… </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>なんでだよ </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>あなたを警戒した猫はぴゃっと草むらに逃げて行ってしまいました </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「ああっ…………」悲痛な叫び </dd></dl>
+<dl style="color:#e91e63" class="group tab_0"><dt>千早</dt><dd>ｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗ </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「…………」手を伸ばしたまま呆然と固まっている </dd></dl>
+<dl style="color:#e91e63" class="group tab_0"><dt>千早</dt><dd>くそわらう </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「…………この村に来てからロクなことがない」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>猫に振られたあなたは、とぼとぼと公園を出ることだろう。 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「いや猫は悪くない…悪くないんだ…」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「やっぱ初対面であれは馴れ馴れしかったか…」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>とぼとぼ… </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>コンビニにでも行くか、と。<br>あなたはじりじりとアスファルトを熱する日差しに汗をたらしながら、歩みを進める。 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>なぜアスファルトなのかは、あなたが一番わかっているだろう。 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br><br>森はもう、懲り懲りなのだった。<br><br><br> </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>森は通るなよ </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>分かってる、よし </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br><br>…<br><br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>しばらく歩いていると、一人の少年が道のど真ん中に立っているところに出くわした。 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>少年は目の上に手をやり、帽子のつばのような役割を担わせながら、道の先を見ていた。 </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>いい景色 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>□<br>　▶ 話しかける<br>　▶ 話しかけない </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「ん？どうしたんだろう」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>何かあったのかな、話しかけよう </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「おーい？そこの君、どうかした？」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「…………わ、びっくりした」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「あ、ごめんごめん驚かせて」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「ううん、大丈夫。」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>少年はあなたに気が付くと、道の先を指さした。 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「ねえ、お兄さん。あれ、何？」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「んん？」指さす方向を見る </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>少年が見る先には、水たまりがあった。<br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>あれは逃げ水と呼ばれる、夏の風物詩だ。<br>簡単に言えば蜃気楼の一種である。<br><br>逃げ水には追い付けない。蜃気楼だから。 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>「あれね、ずっと追いかけているんだけど。まだ追いつけないんだ」<br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>少年が逃げ水を見ながら言う。<br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>「さっきより近づけたから、きっと、もうすぐ追いつけると思うんだけど」<br><br>「ねえ、あれ、何か知ってる？」<br><br> </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「ああ…！ふふ、あれは蜃気楼って言ってね」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「簡単に言うと、幻かな」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「まぼろし？」 </dd></dl>
+<dl style="color:#e91e63" class="group tab_0"><dt>千早</dt><dd>子供とみなと　好きなんだよな </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「そう、確か、冷たい温度と温かい温度がぶつかるときにできるもので、遠くのものが逆さに見えたりする…？だったかな」 </dd></dl>
+<dl style="color:#e91e63" class="group tab_0"><dt>千早</dt><dd>かしこ </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「うろ覚えでごめん、中学校の理科とかで習うと思うよ」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「つまり、あれはほんとうは存在しないってこと」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「存在しない、ってことは、ずっと追いつけないってこと？」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「そうそう、そう言うこと」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「だから追いかけるのはほどほどにね、迷子になったら大変だ」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「うそだ！」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「だってさっきはもっとずっと奥にあったんだ。でも近づけてるよ」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「え？」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「うーん？」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「じゃあ、一緒に行ってみる？」頭ぽりぽり掻く </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「！」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「うん！絶対近づけたんだよ、嘘じゃない」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「ねえ、お兄さん！一緒に追いかけようよ！」<br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>□<br>　▶ 断る<br>　▶ 了承する </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「そっかあ…君は脚が早いんだね…」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「うん、いいよ。あと、みなとでいいよ、名前」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「君は？」 </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>千早</dt><dd>choice[あきら,たかし,はじめ] (choice[あきら,たかし,はじめ]) ＞ はじめ</dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「はじめ！」 </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>ｗｗｗｗｗ </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>ごめん、名前なかったか </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>千早</dt><dd>だいじょうぶｗｗ </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「はじめくん、じゃあ行ってみようか」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「うん、みなとお兄さん！」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「お兄ちゃん、あんま脚早くないから、追いつけなかったらごめん」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「ほんと？僕、かけっこ得意だよ！みなとお兄さんのこと連れてってあげる！」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>あなたはその誘いにのった。<br>少年は嬉しそうにあなたの手を取りぐいぐいと引く。 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「あはは、頼もしいな」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br><br>…<br><br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>何分歩いただろうか。<br>だいたい5分くらいだろう。 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>「うん、やっぱりちょっとずつ近づいてきてる！」<br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>少年は水に近づいている、と言う。<br>そんな気もするし、勘違いのような気もする。 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>あなたは、少年と並んで歩き続ける。 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「ん～～そうかも」納得いくまで付き合うか、の気持ち </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「はじめくんはなんで追いつきたいの？」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「近くで見てみたいから？」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「んー……まだないしょ！」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「えー気になるなあ…おうちはこのへん？」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「ん－ん」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「僕ね、明日まで、おばあちゃんの家に泊まってるんだ」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「あ、そうなんだ、明日までかあ」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「もうすぐ帰っちゃうんだね」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「まあ俺も同じようなものだけど」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「………うーん」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「………僕んち。お母さんとお父さんが、喧嘩しちゃって。」<br><br>「僕、家にいちゃいけないんだって。だからここに来たの」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「……………」やばい、デリケートなところをついてしまった…と青ざめる </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「どっちにもついていきたくなかったら、ずっとここにいていいって言われたんだ。」<br><br>「それって、どういう意味なんだろう」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>少年はあなたの隣で唐突に話し出した。<br><br>あなたに聞いてほしい、というわけではなく、ただ、吐き出したいだけのように思える。 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「……そうなんだ……喧嘩はつらいね」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「うん。よく、わかんないけど………何か、言い合いっこしてた」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「………そっかあ……それでこの村に……」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「おばあちゃん家は楽しい？」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「う～ん……」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「ねえ、みなとお兄さん」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「うん？」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「おばあちゃんが教えてくれたことなんだけど」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「地鏡………って、知ってる？」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>＜知識＞ </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>CCB&lt;=85 【知識】 (1D100&lt;=85) ＞ 9 ＞ スペシャル</dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>知ってた… </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>千早</dt><dd>さす主席 </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>へへへ </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>あなたは、それが逃げ水の別の言い方だと知っている。春の季語だ。 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「うん…一応知ってるけど」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「さっき言った、蜃気楼のことだよね」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「うん。おばあちゃんはね、地面に鏡ができることって言ってた」<br><br>「………だから僕も、きっとあれのことだと思って」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「ああ……確かに、蜃気楼より、その表現の方がしっくり来るね」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「地面に鏡…言われてみればそんな風に見えるな」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>「………鏡は、踏んじゃいけないんだって。」<br><br><br>「だから追いついちゃダメって」<br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>「どうしてか知ってる？」<br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>＜知識＞または＜オカルト＞ </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>CCB&lt;=85 【知識】 (1D100&lt;=85) ＞ 73 ＞ 成功</dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>ある地域では「特定の日に鏡に入りたいと念じると鏡の中の世界に閉じ込められてしまう」という伝承がある。<br>それと同じで、鏡を踏むと中に入ってしまうと考えているのでは？と予想がついた。 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「それはきっと…鏡を踏むと、中に入ってしまうかもしれないから…だと思うな」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「そういう話を聞いたことがある…何かの日に、鏡に入りたいって思いながら踏むと鏡の世界に閉じ込められてしまうって」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「おばあさんが言ってたのはそれじゃないかな？」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「なあんだ、お兄さんも知ってたんだ」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「おばあさん、君のこと心配してるんだよ、きっと」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「はじめくんがどっかに行っちゃったらやだなあって」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「………」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「あのね。」<br><br>「11月11日に鏡に映りながら念じると、鏡の中に入っちゃうんだって」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「みなとお兄さん、どうして11月11日なんだと思う？」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「……１１月１１日……数字が…左右で一緒だから？」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「鏡に映ったみたいに」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>あれ？１月１日でもいいのかそしたら？ </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「んー、はんぶん当たりかな」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「日本記念日協会ってあるでしょ？今日は何の日、を、登録してるところ」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「あー、あるね」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「そこにね、東京都鏡商工業協同組合っていうところが、11月11日を”鏡の日”って登録申請したんだ。それが通ったから、11月11日は鏡の日、ってなってる」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>少年は前を向いたまま話し続ける。 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「どうして11月11日が鏡の日なのかっていうと、月である11と日付である11は左右対称で、漢字で裏返しても同じになる鏡文字っていう理由からなんだ」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「でも、それじゃあ」<br><br>「鏡の日が出来てから、この伝承ができたのかなぁって、不思議に思って」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「く、詳しい…！」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「鏡の日が登録された日はわからないけど、東京都鏡商工業協同組合が設立されたのは昭和19年の9月18日なんだ」<br><br>「そんな最近できた団体が登録した日付が、伝承と呼ばれるほどのものに関わってくるのって、おかしいよね」<br><br>「だから今日は何の日に登録されるよりも前に、11月11日は、鏡に関係深い日付とされていたんじゃないかな。昔、から」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>少年は、前を見ている。<br><br>いやに淡々と、豊富な知識をしゃべるものだ。 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「………」唖然としている </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「は、はじめくん？」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「まあ、それはいいんだ。鏡の中に入る話をしたいから、今は」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「お兄さんちょっとついていけてな…え？」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「怪談話にもある合わせ鏡も、鏡の中に入っちゃうって話だよね。」<br><br>「結構鏡の中に入るっていう話はメジャーなんだろうな」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>少年が、足を止めた。<br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>「じゃあ」<br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br><br>「その鏡の世界には、何がいると思う？」<br><br><br> </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「鏡の世界……ってことは、左右反転した、自分たち？とか？」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「名前も逆になってるのかな…となみ？」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「ふうん、みなとお兄さんはそう思うんだ」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「はじめくんはどう思うの？」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>有識者の見解を聞きたい気持ち </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>「………僕はね、」<br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br><br>「神様がいると思う」<br><br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>少年は前を向いている。 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「かみさま」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>逃げていく水、否。<br><br>地にある鏡を見ている。<br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「みなとお兄さん、」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「禁足地って知ってるかな。」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「きんそくち？入っちゃいけない場所？」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「そう。禁足地は、その字の通り、足を踏み入れてはいけない場所。」<br><br>「理由はいろいろあるけど、多くの場合、神様がいるから、神様の怒りに触れるから」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「ねえ、」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>ふむふむ、と神妙な顔で頷く </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>「足を踏み入れてはいけない。と」<br><br>「足で踏んではいけない。って」<br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br><br>「同じじゃない？」<br><br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>少年があなたを見た。 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「んん……？同じ……かな？」首をかしげる </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「うん、そう。あれの中には、神様がいるんだよ。きっと」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「さっきの質問、今答えるね。」<br><br>「僕が、あれに追いつきたい理由。」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「………」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br><br>「僕はね……神様に会うんだ」<br><br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>少年はそういうと、突然駆け出した。<br>あなたの手をつかんで。<br>すごい力で手を引かれ、あなたの足は、自然と一緒に動き出す。 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>＜目星＞ </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「えっわっちょ、ちょ、ちょ！？！？」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>CCB&lt;=80 【目星】 (1D100&lt;=80) ＞ 46 ＞ 成功</dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「力強いな君！？！？」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>少年が満面の笑みで前を見つめていることに気が付く。<br><br>目が、おかしい。 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「は、はじめくん！？！？」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>「鏡の中に入るんだ、それで、僕は、神様に会うんだ！」<br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>「ねえみなとお兄さん、一緒に行こうよ！一緒に会おうよ！神様に！」<br><br>「それで僕の分もお願いしてよ！！」<br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>少年が走る。<br>あなたも、走る。<br><br>前を見る。 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br><br><br>水たまりに、近づいている。<br><br><br><br> </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「ま、待って、神様に！？」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>そんなことはあり得ないのに。<br><br>だってあれは………蜃気楼だから。<br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>0/1D2の正気度を失う。 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「神様に会ってどうするの！？！」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>1d100&lt;=65 【正気度ロール】 (1D100&lt;=65) ＞ 73 ＞ 失敗</dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>1d2 (1D2) ＞ 2</dd></dl>
+<dl style="color:#888888" class="main"><dt>system</dt><dd>[ 四辻みなと ] SAN : 65 → 63 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「な、なんで近づいてるんだ…！？！？」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>「ほら！ほら！」<br><br>「やっぱり追いつけるんだ！」<br><br>「嘘だったんだ！」<br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>ぐいぐいと手を引く少年は止まらない。<br>目は血走り、ハアハアと息を荒くし、しゃべりながら走っているせいで口の端からよだれをたらし。 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br><br>「ほら！！！！」<br><br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br><br>少年が、足を止めた。<br><br><br> </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「待って、はじめくん、何かおかしい！！」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>ゆっくりと少年が歩く。<br><br>そこでやっと、あなたの手を離した。 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>数歩先には、水たまりが＿＿<br><br>＿＿逃げ水が、地鏡が、ある。<br><br> </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「はあ…はあ…はあ…」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「………！？！？」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>「ほら、はは、追いつけたんだ。」<br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br><br>「踏んじゃいけない？そんなの、知らない」<br><br><br>「地面にあるものを踏んで何が悪い」<br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>少年が足を進める。<br>一歩、一歩。<br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>＜知識＞または＜オカルト＞ </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>CCB&lt;=85 【知識】 (1D100&lt;=85) ＞ 1 ＞ 決定的成功/スペシャル</dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>！？ </dd></dl>
+<dl style="color:#e91e63" class="main"><dt>千早</dt><dd>おあ </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>早まらないように腕掴みたいですが </dd></dl>
+<dl style="color:#e91e63" class="main"><dt>千早</dt><dd>チケットどうぞ～～～！！ </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>やったあ！？ </dd></dl>
+<dl style="color:#888888" class="main"><dt>system</dt><dd>[ 四辻みなと ] クリチケ : 0 → 1 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>あなたはこんなことを思い出す。 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>………禁忌の話があったが。<br><br>禁忌というなら、こんな禁忌もある。<br><br>『鏡を表に向かって置くと気違になる』<br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>逃げ水は、地鏡は、地面に表向きに置かれているのと同義だ。<br><br>＿＿＿ならば。あれは、人を気違にする？ </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「駄目だ……！！！」腕引いて引き留めたい </dd></dl>
+<dl style="color:#545454" class="group tab_1"><dt>▼</dt><dd>知識　1C </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>少年がくるりと振り返った。<br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>あと一歩で水を踏む、そんなところで。<br><br>あなたに手を差し出した。<br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>「こっちに来なよ。一緒に飛び込もうよ」<br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>少年が、笑った。 </dd></dl>
+<dl style="color:#545454" class="main"><dt>05_13</dt><dd><br><br><br>「一緒に神様に会いに行こう」<br><br><br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>□<br>　▶ 一緒に行く<br>　▶ 断る </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「だめだ、それは、よくない」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「そっちに行ってしまってはだめだ」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>あなたは、その誘いに乗らなかった。 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「ふうん」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>少年は、なんでもないことのように呟く。 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>「でもさ、みなとお兄さん」<br><br> </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「え？」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「もう、気づいているんじゃないの」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>「この村、おかしい、って」<br><br> </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「………っ！」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>少年は一歩、後ろに下がった。 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>ざわ、と鳥肌が立つ </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>「おかしいのって、どこまでで、」<br><br>「誰までで、」<br><br>「いつまで、なんだろうね」<br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>水の淵を踏んでいるのに、水音はない。<br><br>あれはやはり、ただの水たまりではない。 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「何を言って……」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>「ねえ、いくつ変な体験をした？」<br><br> </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「ふたつ……？」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>「僕はね、一昨日からここに来たんだけど、毎日変なことが起きるんだ。」<br><br>「だからこれでみっつめ」<br><br>「この水を踏んで、みっつめ」<br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「そっちは？」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「俺も…これでみっつめ」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>「……………ねえ、みなとお兄さん、」<br><br> </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「…………なんだい」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br><br>「僕は、もうこの村から逃げるよ。」<br><br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>「子供はね、」<br><br>「こうでもしないと、いたくない場所から逃げられないんだ。子供だからね」<br><br> </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「ま、って、だって、それは、君が」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「君が君じゃなくなっちゃかもしれない」 </dd></dl>
+<dl style="color:#03a9f4" class="group tab_0"><dt>ぽるた</dt><dd>きた </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>「あなたは………」<br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>「僕ほど、子供じゃないでしょう？」<br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br><br>「逃げるときは、もっと、」<br><br><br>「僕より頭のいい方法で逃げてね」<br><br><br> </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「………」ヒュッ…と息を呑む </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br><br>「たくさんたくさん走るんだよ」<br><br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>少年はさらに一歩、下がった。<br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>彼の体が、まっすぐに落ちた。<br><br>逃げ水の中に。<br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>□<br>　▶ 覗き見る<br>　▶ 覗き見ない </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「……………」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「はじめくん？」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>覗き込みます </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>あなたはその水を覗いた。 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>表向きに置かれた状態の鏡を覗き見るかの如く、顔を、その上にもっていった。 </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>やばいかも </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>いやでもそうするって </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>逃げ水の中は黒い。<br><br>暗い。<br><br> </dd></dl>
+<dl style="color:#03a9f4" class="group tab_0"><dt>ぽるた</dt><dd>あ </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>暗い、黒い、<br><br>何も見えない、真っ暗闇。<br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>そこで＿＿<br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>＿＿そう、<br><br>それは、暗闇ではないと気付いた。<br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>大きな生き物の、体。<br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>それが大きすぎるせいで全体を認識できない。体の一部しか見ることができない。<br>だから、暗闇だと思ってしまう。<br> </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「え………？」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>07_8</dt><dd><br><br>ソレは、目を開けた。<br><br><br> </dd></dl>
+<dl style="color:#03a9f4" class="group tab_0"><dt>ぽるた</dt><dd>ギャ </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br><br>ゴグ=フール、狂気を食べるものと遭遇した探索者は、<br>1D10/1D100の正気度を失う。<br><br><br> </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>ちょっと深呼吸をさせてください </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>千早</dt><dd>はい </dd></dl>
+<dl style="color:#e91e63" class="group tab_0"><dt>千早</dt><dd>まったく一緒～～……………………………………… </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>1d100&lt;=63 【正気度ロール】 (1D100&lt;=63) ＞ 88 ＞ 失敗</dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>あーーーーーーーーあああああ </dd></dl>
+<dl style="color:#545454" class="zatsudan"><dt>▼</dt><dd>一思いに振ってください。 </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>ちなみにクリチケは </dd></dl>
+<dl style="color:#545454" class="zatsudan"><dt>▼</dt><dd>使ってもいいですが、任せます </dd></dl>
+<dl style="color:#03a9f4" class="group tab_0"><dt>ぽるた</dt><dd>あーああ… </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>1d100 (1D100) ＞ 17</dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>えらすぎ </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>えらいんだこれ… </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>17、減らしてください </dd></dl>
+<dl style="color:#888888" class="main"><dt>system</dt><dd>[ 四辻みなと ] SAN : 63 → 47 </dd></dl>
+<dl style="color:#888888" class="main"><dt>system</dt><dd>[ 四辻みなと ] SAN : 47 → 46 </dd></dl>
+<dl style="color:#03a9f4" class="group tab_0"><dt>ぽるた</dt><dd>偉すぎ！！！！！！！ </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>アイデアをロールしましょうか </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>CCB&lt;=65 【アイデア】 (1D100&lt;=65) ＞ 55 ＞ 成功</dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>うっぐっ </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>おめでとうございます。長期短期で発狂発症しました。<br>処遇は内容を見てから決めようかな……… </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>まずは短期から。1d10を2回振ってください。種類・期間の順とします </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>1d10 (1D10) ＞ 10</dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>1d10 (1D10) ＞ 4</dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>10.昏迷（胎児のような姿勢をとる、物事を忘れる）あるいは緊張症（我慢することはできるが意思も興味もない：強制的に単純な行動をとらせることはできるが、自発的に行動することはできない）<br><br>1分半ぐらいこの状態が続くこととします。 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>頭が真っ白になる感じかな？ </dd></dl>
+<dl style="color:#03a9f4" class="group tab_0"><dt>ぽるた</dt><dd>アリアリ </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>なるほど </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>続いて不定。1d10を2回振ります。 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>1d10 (1D10) ＞ 10</dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>1d10 (1D10) ＞ 3</dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>期間どっちだ…二個目であれ… </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>10.強迫観念にとりつかれた行動（手を洗い続ける、祈る、特定のリズムで歩く、割れ目をまたがない、銃を絶え間なくチェックし続けるなど）<br><br>3か月この状態です。 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>これなら全然ありですね </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>良い方だな！？ </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>軽くてもいいので、卓中何か取り入れてください </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>はい </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>では、描写を続けていきます。 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br><br>…<br><br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>頭が真っ白になる。<br>目の前の現実を受け入れることができない。 </dd></dl>
+<dl style="color:#03a9f4" class="group tab_0"><dt>ぽるた</dt><dd>イイ </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「え………あ………？なんだ……？」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「俺………どこで……何を……？」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>狂気に染まるあなたに、鏡の向こうの神が手をのばす。 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>あの少年は食われた。<br>次は。自分だ。<br><br> </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「…………はは………なんだこれ…」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「………………なにも、わかんないや」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br><br>―――その時。<br><br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br><br>あなたは首の後ろを誰かにつかまれ、勢いよく引かれた。<br><br><br> </dd></dl>
+<dl style="color:#03a9f4" class="group tab_0"><dt>ぽるた</dt><dd>あーもう </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br><br>「ちょっと！危ないよ、熱中症！？」<br><br><br> </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「……………」ぼうっとしている </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「…………だれ？」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>「みなと！？みなと、しっかり！」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>目の前の人間に、頬を叩かれる。 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>一時的発狂は、ここで解けたことにしていいです。 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「…………みなと？……みなと………って俺か！」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>そこにいたのは、叔父だった。<br><br> </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「おじさん……！」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>「どうしたの、こんなところで倒れ込んで……具合でも悪いの？」<br><br> </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「…………」しきりに周囲を警戒する </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「え？」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>逃げ水をもう一度見ようとすれば、もう、そこには何もなくて。<br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>ただ、あなたが、膝をつき、首を垂れ、地面に顔を近づけている状態で。<br><br> </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「………？あれ……？」 </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>地面にぺたぺた触れる </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「はじめくん……？」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br>そこで、あなたははっきりと認識することだろう。<br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br><br>ああ。<br><br>あの子は連れていかれてしまった。<br><br><br> </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>「……………」 </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br><br><br>…<br><br><br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd><br><br><br>…<br><br><br><br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>**********************************<br><br><br><br>「夏に至る病」3話<br>  6/20：逃げ水駆け足<br><br><br>　　END3 「蛇足」<br><br><br><br>**********************************<br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>**********************************<br><br><br>生還報酬　SAN+1D10<br><br>ゴグ＝フールの目撃で正気度が0になった場合も、この生還報酬を受け取ることにより生還扱いとなる<br>正気度にマイナスはない、つまり、このエンドを迎えた探索者は必ず正気度が+1以上となる<br><br>たとえ正気度が一桁だろうと、命ある限り、探索者は6月21日を迎える<br><br><br>**********************************<br> </dd></dl>
+<dl style="color:#545454" class="main"><dt>▼</dt><dd>これは不可解な出来事のうちの一つだ。これだけで何かがわかるわけがない。<br><br>すべては「夏に至る病」にて完結する。 </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>千早</dt><dd>……………ということで </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>千早</dt><dd>3話目　完走です　おつかれさまです…………… </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>はあ・・・・・・・放心している </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>ありがとうございました　ありがとうございました </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>また・・・テイストがちがくて </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>千早</dt><dd>ね…………… </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>え？死んだと思ったし普通に </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>千早</dt><dd>背筋ぞわぞわする </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>いやーーーーーそっか・・・そっかあ </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>えええええええ </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>かなしいんだけど </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>千早</dt><dd>うん…………… </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>千早</dt><dd>はじめくん　確定ロストです </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>ああああああああああ </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>千早</dt><dd>慈悲はありません </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>そうなのかああああいやその方が諦めつくっちゃつくが </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>おわったあとの　何もない地面 </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>なんだこの　この </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>得も言われぬ後味 </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>千早</dt><dd>ね～～～…………… </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>千早</dt><dd>おもしれ～～～～～～～～～～～～～～～！！！！！ </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>はあ～～～～～～～～ </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>面白い　面白い </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>こんな話ごとに違うんだ </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>千早</dt><dd>ね </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>怖さの種類が </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>各種取り揃えられてる・・・ </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>ええええ　ぞわぞわした </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>村の話でてきたとこ </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>千早</dt><dd>な </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>千早</dt><dd>雄弁に話始めるとこもめちゃくちゃこわい </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>こわいこわいこわいこわい </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>最初はへえ…って聞いてたのに </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>新手の恐怖・・・ </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>あーーーーーロストかあああああ </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>千早</dt><dd>はい </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>千早</dt><dd>でも覗き込むとこ　そうしない方がいいのわかってるのにそうしちゃうよね </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>千早</dt><dd>同じ道辿っています　握手 </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>あそこではい逃げますとはできないよ・・・ </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>わあ　握手 </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>千早</dt><dd>だからといってまだロスト確定したわけじゃないので安心してください </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>ほう？？？ </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>千早</dt><dd>クリチケ　大事に握りしめとけよ </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>４話目かあ　ぜんぶ </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>ありがとう　お陰様で残っております </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>ギリギリ生きてるぞ・・・ </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>千早</dt><dd>次話どうする？まかせる　わたしはどっちでもいい　やるならこのままぶっ通しでやれば終わると思う </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>あ、ほんと？私は大丈夫です </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>千早</dt><dd>行くか！！！！！！！！！！！！ </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>KPが大丈夫なら </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>お願いします！！！！！！ </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>千早</dt><dd>生還報酬まわして！！ </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>へい！！！！！ </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>1d10 (1D10) ＞ 10</dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>千早</dt><dd>成長も成長でもSAN回復でもどっちでもいいです </dd></dl>
+<dl style="color:#009688" class="main"><dt>四辻みなと</dt><dd>おお </dd></dl>
+<dl style="color:#e91e63" class="main"><dt>千早</dt><dd>えら～～～い！！！ </dd></dl>
+<dl style="color:#888888" class="main"><dt>system</dt><dd>[ 四辻みなと ] SAN : 46 → 56 </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>SANにしとくか </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>1d3 (1D3) ＞ 2</dd></dl>
+<dl style="color:#888888" class="main"><dt>system</dt><dd>[ 四辻みなと ] SAN : 56 → 58 </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>よしよし何とか </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>千早</dt><dd>OKOK！といれ行ったり飲み物のんできな　部屋準備します </dd></dl>
+<dl style="color:#009688" class="zatsudan"><dt>四辻みなと</dt><dd>そうする！ぶっ通しでありがとう！ </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>千早</dt><dd>ディスコードにお部屋を貼りました！そっちで会おう！！ </dd></dl>
+<dl style="color:#03a9f4" class="group tab_0"><dt>ぽるた</dt><dd>晩御飯の仕込みによりやや不在の天界でした！ </dd></dl>
+<dl style="color:#03a9f4" class="group tab_0"><dt>ぽるた</dt><dd>次回！ </dd></dl>
+
+</div>
+<footer></footer>
+
+<script>
+const Hide = (checkbox) => {
+  const elmntTarget = document.getElementsByClassName(checkbox.id)
+  for (let intCount = 0; intCount < elmntTarget.length; intCount++) {
+    const message = elmntTarget[intCount]
+    const contexts = message.className.split(' ')
+    let elmntChecked = checkbox.checked
+    contexts.forEach((context) => {
+      const contextCheckbox = document.getElementById(context)
+      if (contextCheckbox) {
+        elmntChecked &= contextCheckbox.checked
+      }
+    })
+    message.style.display = elmntChecked ? 'none' : ''
+  }
+}
+</script>
+</body>
+</html>
